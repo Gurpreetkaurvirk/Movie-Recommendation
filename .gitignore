@@ -1,0 +1,6 @@
+movie_list.pkl
+similarity.pkl
+users.csv
+*.csv
+__pycache__/
+.ipynb_checkpoints/
